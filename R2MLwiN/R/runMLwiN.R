@@ -1438,6 +1438,8 @@ version:date:md5:filename:x64:trial:platform:architecture
 3.19:Oct 2026:ef82793ce936c3d09917d65e77b002dd:mlnscript:TRUE:FALSE:lin:x64
 3.19:Oct 2026:ecd35a68bca2197f14ad4379879a1a55:mlnscript:TRUE:FALSE:lin:x64
 3.19:Oct 2026:e4cd78237f89255d3530798b912cbc8c:mlnscript:TRUE:FALSE:lin:x64
+3.19:Oct 2026:3b3766871bbaebd28e3ec1048bae62ee:mlnscript:TRUE:FALSE:lin:x64
+3.19:Oct 2026:f11c3e8e5bbe05cb79606f8b3058b98d:mlnscript:TRUE:FALSE:lin:x64
 3.19:Oct 2026:e1cb412899c3313f0fc6b9a87fb69af7:mlnscript:TRUE:FALSE:lin:arm64
 3.19:Oct 2026:7ff383d7c291ec3dcef70dda0eb99584:mlnscript:TRUE:FALSE:lin:arm64
 3.19:Oct 2026:52153f11e8f3ce1737a911ef2c194540:mlnscript:TRUE:FALSE:lin:riscv64
