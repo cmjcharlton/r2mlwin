@@ -1447,6 +1447,25 @@ version:date:md5:filename:x64:trial:platform:architecture
 3.19:Oct 2026:db1a42b1510fbb9d125441a7a1391f1d:mlnscript:TRUE:FALSE:bsd:x64
 3.19:Oct 2026:8eb8a4ccce14f0f5c930b68ff7d524b3:mlnscript:TRUE:FALSE:bsd:x64
 3.19:Oct 2026:937fc7defc945abc888ff7f0c6134449:mlnscript:TRUE:FALSE:bsd:x64
+3.20:Nov 2026:44940045d2793597723e5f90bbff86b7:mlwin.exe:TRUE:FALSE:win:x64
+3.20:Nov 2026:b213784b5615aa5754cf5b7aa3448813:mlnscript.exe:TRUE:FALSE:win:x64
+3.20:Nov 2026:46266731e935774d021729c2b3af3aa6:mlnscript:TRUE:FALSE:lin:x64
+3.20:Nov 2026:7717ae225ed71098d5fd9e099adf03d5:mlnscript:TRUE:FALSE:lin:x64
+3.20:Nov 2026:9541d9f652a006de317c86009f7561cb:mlnscript:TRUE:FALSE:lin:x64
+3.20:Nov 2026:f541e7a7b7dc0f02a30b9ed84f4c74af:mlnscript:TRUE:FALSE:lin:x64
+3.20:Nov 2026:792160e8c87bd585cc9b4363cc71c2a7:mlnscript:TRUE:FALSE:lin:x64
+3.20:Nov 2026:b64bdf2ad56404f552b1d16a00e9800f:mlnscript:TRUE:FALSE:lin:x64
+3.20:Nov 2026:add9af0fd346ec8bf69c62de33c3a43d:mlnscript:TRUE:FALSE:lin:x64
+3.20:Nov 2026:267305501e032c161539f1d58d9a015a:mlnscript:TRUE:FALSE:lin:x64
+3.20:Nov 2026:ee2045b6af0d507f9baaf89dd119cdba:mlnscript:TRUE:FALSE:lin:x64
+3.20:Nov 2026:b33f1c0abbf470e1f0d064b8224f2900:mlnscript:TRUE:FALSE:lin:x64
+3.20:Nov 2026:cebe5a1ba43d972a13a763ebe4b32114:mlnscript:TRUE:FALSE:lin:arm64
+3.20:Nov 2026:102dd5bd12db10b6b5ed330f7553e32a:mlnscript:TRUE:FALSE:lin:arm64
+3.20:Nov 2026:f5f003afb3d63ea8a251d4ad27579752:mlnscript:TRUE:FALSE:lin:riscv64
+3.20:Nov 2026:9a4575977410e8cc400d17bc0b296178:mlnscript:TRUE:FALSE:mac:x64&arm64
+3.20:Nov 2026:8040e2bc27a16b3799d949cb60e997b2:mlnscript:TRUE:FALSE:bsd:x64
+3.20:Nov 2026:44bd6e88bc91feb09e4312c7b8c37ba5:mlnscript:TRUE:FALSE:bsd:x64
+3.20:Nov 2026:01a62ebfbf7e3c0e02971580dce00e72:mlnscript:TRUE:FALSE:bsd:x64
 '
   versioninfo <- utils::read.delim(textConnection(versioninfostr), header = TRUE, sep = ":", strip.white = TRUE)
   if (isTRUE(checkversion)) {
