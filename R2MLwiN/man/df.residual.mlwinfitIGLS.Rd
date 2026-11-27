@@ -11,6 +11,9 @@
 
 \item{...}{Other arguments}
 }
+\value{
+The value of the residual degrees-of-freedom extracted from the object x.
+}
 \description{
 Returns the residual degrees-of-freedom extracted from "mlwinfitIGLS" objects.
 }

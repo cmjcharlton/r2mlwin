@@ -11,6 +11,9 @@
 
 \item{...}{Other arguments}
 }
+\value{
+A matrix of the estimated covariances between the parameter estimates of the model.
+}
 \description{
 Extract the approximate variance-covariance matrix from "mlwinfitIGLS" objects
 }

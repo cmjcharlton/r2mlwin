@@ -22,6 +22,9 @@ matrix2df(mat, standardise = FALSE, idstub = "id", weightstub = "weight")
 
 \item{weightstub}{Prefix for columns containing weights; defaults to \code{weight}.}
 }
+\value{
+a data frame suitable for use with MLwiN.
+}
 \description{
 For multiple membership models, translates matrix into a data.frame formatted for MLwiN
  

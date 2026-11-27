@@ -11,6 +11,9 @@
 
 \item{...}{Other arguments}
 }
+\value{
+a named, numeric vector of fixed-effects estimates.
+}
 \description{
 Extract the fixed-effects estimates from "mlwinfitMCMC" objects
 }

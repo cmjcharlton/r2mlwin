@@ -31,6 +31,9 @@ When \code{type="terms"} each component of the linear predictor is returned sepe
 
 \item{...}{Other arguments.}
 }
+\value{
+a vector containing the predicted response for the model.
+}
 \description{
 Returns the predicted data from "mlwinfitIGLS" objects.
 }

@@ -21,14 +21,17 @@ changed via \code{options(MLwiN_path = 'path/to/MLwiN vX.XX/')}).}
 used, the default for this is determined by the version of R used. If
 \code{FALSE}, the 32 bit version is called.}
 }
+\value{
+No return value, called for side effects.
+}
 \description{
 This function converts data from one format to another within MLwiN, via
 MLwiN macro language. The \code{foreign} package allows R to read data files
 for most of these formats.
 }
 \details{
-MLwiN supports conversion between MLwiN (*.wsz, *.ws), Minitab (*.mtw), SAS
-(*.xpt), SPSS (*.sav), and Stata (*.dta) files.
+MLwiN supports conversion between MLwiN (*.wsz, *.ws), JMP (*.jmp), 
+Minitab (*.mtw), SAS (*.xpt), SPSS (*.sav), and Stata (*.dta) files.
 
 
 The converted data file (with a specific extension) will be saved to the file

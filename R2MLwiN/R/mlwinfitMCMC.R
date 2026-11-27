@@ -48,22 +48,21 @@
 #'
 #' @examples
 #' \dontrun{
-#' 
 #' library(R2MLwiN)
 #' # NOTE: if MLwiN not saved in location R2MLwiN defaults to, specify path via:
 #' # options(MLwiN_path = 'path/to/MLwiN vX.XX/')
 #' # If using R2MLwiN via WINE, the path may look like this:
 #' # options(MLwiN_path = '/home/USERNAME/.wine/drive_c/Program Files (x86)/MLwiN vX.XX/')
-#'   
+#'
 #' ## Example: tutorial
 #' data(tutorial, package = "R2MLwiN")
 #'
 #' (mymodel <- runMLwiN(normexam ~ 1 + standlrt + (1 + standlrt | school) + (1 | student),
 #'                      estoptions = list(EstM = 1), data = tutorial)) 
-#' 
+#'
 #' ##summary method
 #' summary(mymodel)
-#' 
+#'
 #' ##BDIC slot
 #' mymodel@@BDIC
 #' }
@@ -515,6 +514,7 @@ setReplaceMethod("[[", signature(x = "mlwinfitMCMC"), function(x, i, j, value) {
 #' @param object an \code{\link{mlwinfitMCMC-class}} object
 #' @param ... other parameters
 #' @seealso \code{\link[stats4]{summary-methods}}
+#' @return an S4 object of class "mlwinfitMCMC" containing the model fit information.
 #' @export 
 setMethod("summary", signature(object = "mlwinfitMCMC"), function(object, ...) {
   object
@@ -746,6 +746,7 @@ setMethod("update", signature(object = "mlwinfitMCMC"), updateMLwiN)
 #' Extract the coefficient vector from "mlwinfitMCMC" objects
 #' @param object An \code{\link{mlwinfitMCMC-class}} object
 #' @param ... Other arguments
+#' @return Coefficients extracted from the model object object.
 #' @seealso \code{\link[stats4]{coef-methods}}
 #' @export 
 setMethod("coef", signature(object = "mlwinfitMCMC"), function(object, ...) {
@@ -755,6 +756,7 @@ setMethod("coef", signature(object = "mlwinfitMCMC"), function(object, ...) {
 #' Extract the approximate variance-covariance matrix from "mlwinfitMCMC" objects
 #' @param object An \code{\link{mlwinfitMCMC-class}} object
 #' @param ... Other arguments
+#' @return A matrix of the estimated covariances between the parameter estimates of the model.
 #' @seealso \code{\link[stats4]{vcov-methods}}
 #' @export 
 setMethod("vcov", signature(object = "mlwinfitMCMC"), function(object, ...) {
@@ -769,6 +771,7 @@ setMethod("vcov", signature(object = "mlwinfitMCMC"), function(object, ...) {
 #' Extract the fixed-effects estimates from "mlwinfitMCMC" objects
 #' @param object An \code{\link{mlwinfitMCMC-class}} object
 #' @param ... Other arguments
+#' @return a named, numeric vector of fixed-effects estimates.
 #' @seealso \code{\link[nlme]{fixed.effects}}
 #' @method fixef mlwinfitMCMC
 #' @export
@@ -782,6 +785,7 @@ fixef.mlwinfitMCMC <- function(object, ...) {
 #' @param object An \code{\link{mlwinfitMCMC-class}} object
 #' @param condVar a logical argument indicating if the conditional variance-covariance matrices of the random effects should be added as an attribute.
 #' @param ... Other arguments
+#' @return an object of class 'ranef.mer' (see\code{\link[lme4]{ranef}} for details).
 #' @seealso \code{\link[nlme]{random.effects}}
 #' @method ranef mlwinfitMCMC
 #' @export
@@ -835,6 +839,7 @@ ranef.mlwinfitMCMC <- function(object, condVar = TRUE, ...) {
 #' @param x An \code{\link{mlwinfitMCMC-class}} object
 #' @param sigma an optional numeric value used as a multiplier for the standard deviations.
 #' @param ... Other arguments
+#' @return a matrix with the estimated variances, standard deviations, and correlations for the random effects.
 #' @method VarCorr mlwinfitMCMC
 #' @export
 VarCorr.mlwinfitMCMC <- function(x, sigma = 1, ...) {
@@ -901,6 +906,7 @@ VarCorr.mlwinfitMCMC <- function(x, sigma = 1, ...) {
 #' Returns the fitted values from "mlwinfitMCMC" objects.
 #' @param object An \code{\link{mlwinfitMCMC-class}} object.
 #' @param ... Other arguments
+#' @return Fitted values extracted from the object object.
 #' @seealso \code{\link[stats]{fitted.values}}
 #' @method fitted mlwinfitMCMC
 #' @export 
@@ -911,6 +917,7 @@ fitted.mlwinfitMCMC <- function(object, ...) {
 #' Returns the residual data from "mlwinfitMCMC" objects.
 #' @param object An \code{\link{mlwinfitMCMC-class}} object
 #' @param ... Other arguments.
+#' @return Residuals extracted from the object object.
 #' @seealso \code{\link[stats]{residuals}}
 #' @method residuals mlwinfitMCMC
 #' @export 
@@ -944,6 +951,7 @@ residuals.mlwinfitMCMC <- function(object, ...) {
 #' @param se.fit logical. When this is \code{TRUE} (not default) standard error estimates are returned for each prediction.
 #' @param terms if \code{type="terms"}, which terms (default is all terms), a character vector.
 #' @param ... Other arguments
+#' @return a vector containing the predicted response for the model.
 #' @seealso \code{\link[stats]{predict}}
 #' @method predict mlwinfitMCMC
 #' @export 
@@ -1037,6 +1045,7 @@ predict.mlwinfitMCMC <- function(object, newdata = NULL, params = NULL, type = "
 #' Returns the number of used observations from "mlwinfitMCMC" objects.
 #' @param object An \code{\link{mlwinfitMCMC-class}} object.
 #' @param ... Other arguments.
+#' @return Number of complete observations used in the model fit.
 #' @seealso \code{\link[stats]{nobs}}
 #' @method nobs mlwinfitMCMC
 #' @export 
@@ -1047,6 +1056,7 @@ nobs.mlwinfitMCMC <- function(object, ...) {
 #' Summarize "mlwinfitMCMC" objects
 #' @param object an \code{\link{mlwinfitMCMC-class}} object
 #' @param ... other parameters
+#' @return No return value, called for side effects.
 #' @method summary mlwinfitMCMC
 #' @export
 summary.mlwinfitMCMC <- function(object, ...) {
@@ -1059,6 +1069,7 @@ summary.mlwinfitMCMC <- function(object, ...) {
 #' @param signif.stars logical. If TRUE, 'significance stars' are printed for each coefficient.
 #' @param z.ratio logical. If TRUE, z-ratio values are displayed for each coefficient.
 #' @param ... other parameters
+#' @return No return value, called for side effects.
 #' @seealso \code{\link[base]{print}}
 #' @method print mlwinfitMCMC
 #' @export 
@@ -1071,6 +1082,7 @@ print.mlwinfitMCMC <- function(x, digits = max(3, getOption("digits") - 2), sign
 #' Summarize "mlwinfitMCMC" objects
 #' @param object an \code{\link{mlwinfitMCMC-class}} object
 #' @param ... other parameters
+#' @return No return value, called for side effects.
 #' @seealso \code{\link[methods]{show}}
 #' @method show mlwinfitMCMC
 #' @export
@@ -1092,6 +1104,7 @@ update.mlwinfitMCMC <- function(object, ...) {
 #' Extract the coefficient vector from "mlwinfitMCMC" objects
 #' @param object An \code{\link{mlwinfitMCMC-class}} object
 #' @param ... Other arguments
+#' @return Coefficients extracted from the model object object.
 #' @seealso \code{\link[stats]{coef}}
 #' @method coef mlwinfitMCMC
 #' @export
@@ -1102,6 +1115,7 @@ coef.mlwinfitMCMC <- function(object, ...) {
 #' Extract the approximate variance-covariance matrix from "mlwinfitMCMC" objects
 #' @param object An \code{\link{mlwinfitMCMC-class}} object
 #' @param ... Other arguments
+#' @return A matrix of the estimated covariances between the parameter estimates of the model.
 #' @seealso \code{\link[stats]{vcov}}
 #' @method vcov mlwinfitMCMC
 #' @export
@@ -1113,6 +1127,7 @@ vcov.mlwinfitMCMC <- function(object, ...) {
 #' @param x See \code{\link[stats]{formula}}
 #' @param env See \code{\link[stats]{formula}}
 #' @param ... Other arguments; see \code{\link[stats]{formula}}
+#' @return a model formula.
 #' @method formula mlwinfitMCMC
 #' @export
 formula.mlwinfitMCMC <- function(x, env = parent.frame(), ...) {
@@ -1127,6 +1142,7 @@ formula.mlwinfitMCMC <- function(x, env = parent.frame(), ...) {
 #' @param include.pd should the pD be reported?
 #' @param include.dic should the DIC be reported?
 #' @param ... Other arguments.
+#' @return The function returns a \link[texreg]{texreg-class} object.
 #' @seealso \code{\link[texreg]{extract}}
 #' @export 
 setMethod("extract", signature = className("mlwinfitMCMC", "R2MLwiN"), function(model, include.nobs = TRUE, include.dbar = TRUE, include.dthetabar = TRUE, include.pd = TRUE, include.dic = TRUE, ...) {
@@ -1185,6 +1201,7 @@ setMethod("extract", signature = className("mlwinfitMCMC", "R2MLwiN"), function(
 #' @param obj An \code{\link{mlwinfitMCMC-class}} model.
 #' @param alpha level of the confidence intervals; their coverage should be 1-alpha/2
 #' @param ... Other arguments.
+#' @return model parameter statistics in a form usable by the memisc package.
 #' @seealso \code{\link[memisc]{getSummary}}
 #' @method getSummary mlwinfitMCMC
 #' @export 
@@ -1226,6 +1243,7 @@ getSummary.mlwinfitMCMC <- function (obj, alpha = 0.05, ...) {
 #' @param conf.int should the confidence interval be included?
 #' @param conf.level confidence interval level
 #' @param ... Other arguments.
+#' @return A \code{\link[tibble]{tibble}} with information about model components.
 #' @seealso \code{\link[generics]{tidy}}
 #' @method tidy mlwinfitMCMC
 #' @export 
@@ -1278,6 +1296,7 @@ tidy.mlwinfitMCMC <- function(x, conf.int = FALSE, conf.level = .95, ...) {
 #' @param type.predict Type of prediction to compute
 #' @param type.residuals Type of residuals to compute
 #' @param ... Other arguments.
+#' @return A \code{\link[tibble]{tibble}} with information about data points.
 #' @seealso \code{\link[generics]{augment}}
 #' @method augment mlwinfitMCMC
 #' @export 
@@ -1289,6 +1308,7 @@ augment.mlwinfitMCMC <- function(x, data = x@data, newdata = NULL, type.predict,
 #' Extract GOF measures from a statistical object (broom package).
 #' @param x An \code{\link{mlwinfitMCMC-class}} model.
 #' @param ... Other arguments.
+#' @return a one-row data frame containing goodness of fit statistics for the model.
 #' @seealso \code{\link[generics]{glance}}
 #' @method glance mlwinfitMCMC
 #' @export 

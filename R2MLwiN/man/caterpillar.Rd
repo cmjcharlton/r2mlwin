@@ -41,6 +41,9 @@ should be used; see \code{\link[graphics]{plot.default}}.}
 
 \item{main}{A main title for the plot; see \code{\link[graphics]{plot.default}}.}
 }
+\value{
+No return value, called for side effects.
+}
 \description{
 A convenient wrapper for the \code{plot} function with the addition
 of error bars, e.g. to create caterpillar plots.

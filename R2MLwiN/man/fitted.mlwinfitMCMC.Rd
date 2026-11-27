@@ -11,6 +11,9 @@
 
 \item{...}{Other arguments}
 }
+\value{
+Fitted values extracted from the object object.
+}
 \description{
 Returns the fitted values from "mlwinfitMCMC" objects.
 }

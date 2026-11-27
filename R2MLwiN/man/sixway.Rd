@@ -23,6 +23,9 @@ auto-correlation function. \code{pacf.maxlag = 10} by default. See \code{\link[s
 \item{...}{Other graphical parameters (see \code{\link[graphics]{par}} for
 details).}
 }
+\value{
+No return value, called for side effects.
+}
 \description{
 This function produces a variety of diagnostic plots and statistics for MCMC
 chains.

@@ -23,6 +23,9 @@
 
 \item{...}{other parameters}
 }
+\value{
+No return value, called for side effects.
+}
 \description{
 Summarize "mlwinfitMCMC" objects
 }

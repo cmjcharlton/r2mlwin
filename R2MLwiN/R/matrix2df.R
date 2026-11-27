@@ -11,6 +11,7 @@
 #' @param standardise If \code{TRUE}, ensures the row sums to one; defaults to \code{FALSE}.
 #' @param idstub Prefix for columns containing IDs; defaults to \code{id}.
 #' @param weightstub Prefix for columns containing weights; defaults to \code{weight}.
+#' @return a data frame suitable for use with MLwiN.
 #' 
 #' @author Zhang, Z., Charlton, C.M.J., Parker, R.M.A., Leckie, G., and Browne,
 #' W.J. (2016) Centre for Multilevel Modelling, University of Bristol, U.K.

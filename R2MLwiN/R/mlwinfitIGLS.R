@@ -357,6 +357,7 @@ setReplaceMethod("[[", signature(x = "mlwinfitIGLS"), function(x, i, j, value) {
 #' @param object an \code{\link{mlwinfitIGLS-class}} object
 #' @param ... other parameters
 #' @seealso \code{\link[stats4]{summary-methods}}
+#' @return an S4 object of class "mlwinfitIGLS" containing the model fit information.
 #' @export
 setMethod("summary", signature(object = "mlwinfitIGLS"), function(object, ...) {
   object
@@ -497,6 +498,7 @@ printIGLS <- function(x, digits = max(3, getOption("digits") - 2), signif.stars 
 
 #' Show objects of class "mlwinfitIGLS"
 #' @param object an \code{\link{mlwinfitIGLS-class}} object
+#' @return No return value, called for side effects.
 #' @seealso \code{\link[stats4]{show-methods}}
 #' @export
 setMethod("show", signature(object = "mlwinfitIGLS"), function(object) printIGLS(object))
@@ -566,6 +568,7 @@ setMethod("update", signature(object = "mlwinfitIGLS"), updateMLwiN)
 #' Extract the coefficient vector from "mlwinfitIGLS" objects
 #' @param object An \code{\link{mlwinfitIGLS-class}} object
 #' @param ... Other arguments
+#' @return Coefficients extracted from the model object object.
 #' @seealso \code{\link[stats4]{coef-methods}}
 #' @export
 setMethod("coef", signature(object = "mlwinfitIGLS"), function(object, ...) {
@@ -575,6 +578,7 @@ setMethod("coef", signature(object = "mlwinfitIGLS"), function(object, ...) {
 #' Extract the approximate variance-covariance matrix from "mlwinfitIGLS" objects
 #' @param object An \code{\link{mlwinfitIGLS-class}} object
 #' @param ... Other arguments
+#' @return A matrix of the estimated covariances between the parameter estimates of the model.
 #' @seealso \code{\link[stats4]{vcov-methods}}
 #' @export
 setMethod("vcov", signature(object = "mlwinfitIGLS"), function(object, ...) {
@@ -589,6 +593,7 @@ setMethod("vcov", signature(object = "mlwinfitIGLS"), function(object, ...) {
 #' Extract the fixed-effects estimates from "mlwinfitIGLS" objects
 #' @param object An \code{\link{mlwinfitIGLS-class}} object
 #' @param ... Other arguments
+#' @return a named, numeric vector of fixed-effects estimates.
 #' @seealso \code{\link[nlme]{fixed.effects}}
 #' @method fixef mlwinfitIGLS
 #' @export
@@ -602,6 +607,7 @@ fixef.mlwinfitIGLS <- function(object, ...) {
 #' @param object An \code{\link{mlwinfitIGLS-class}} object
 #' @param condVar a logical argument indicating if the conditional variance-covariance matrices of the random effects should be added as an attribute.
 #' @param ... Other arguments
+#' @return an object of class 'ranef.mer' (see\code{\link[lme4]{ranef}} for details).
 #' @seealso \code{\link[nlme]{random.effects}}
 #' @method ranef mlwinfitIGLS
 #' @export
@@ -655,6 +661,7 @@ ranef.mlwinfitIGLS <- function(object, condVar = TRUE, ...) {
 #' @param x An \code{\link{mlwinfitIGLS-class}} object
 #' @param sigma an optional numeric value used as a multiplier for the standard deviations.
 #' @param ... Other arguments
+#' @return a matrix with the estimated variances, standard deviations, and correlations for the random effects.
 #' @method VarCorr mlwinfitIGLS
 #' @export
 VarCorr.mlwinfitIGLS <- function(x, sigma = 1, ...) {
@@ -721,6 +728,7 @@ VarCorr.mlwinfitIGLS <- function(x, sigma = 1, ...) {
 #' Returns the residual degrees-of-freedom extracted from "mlwinfitIGLS" objects.
 #' @param object An \code{\link{mlwinfitIGLS-class}} object.
 #' @param ... Other arguments
+#' @return The value of the residual degrees-of-freedom extracted from the object x.
 #' @seealso \code{\link[stats]{nobs}}, \code{\link[stats]{coef}}
 #' @method df.residual mlwinfitIGLS
 #' @export
@@ -731,6 +739,7 @@ df.residual.mlwinfitIGLS <- function(object, ...) {
 #' Returns the fitted values from "mlwinfitIGLS" objects.
 #' @param object An \code{\link{mlwinfitIGLS-class}} object.
 #' @param ... Other arguments.
+#' @return Fitted values extracted from the object object.
 #' @seealso \code{\link[stats]{fitted.values}}
 #' @method fitted mlwinfitIGLS
 #' @export
@@ -741,6 +750,7 @@ fitted.mlwinfitIGLS <- function(object, ...) {
 #' Returns the residual data from "mlwinfitIGLS" objects.
 #' @param object An \code{\link{mlwinfitIGLS-class}} object
 #' @param ... Other arguments.
+#' @return Residuals extracted from the object object.
 #' @seealso \code{\link[stats]{residuals}}
 #' @method residuals mlwinfitIGLS
 #' @export
@@ -775,6 +785,7 @@ residuals.mlwinfitIGLS <- function(object, ...) {
 #' @param se.fit logical. When this is \code{TRUE} (not default) standard error estimates are returned for each prediction.
 #' @param terms if \code{type="terms"}, which terms (default is all terms), a character vector.
 #' @param ... Other arguments.
+#' @return a vector containing the predicted response for the model.
 #' @seealso \code{\link[stats]{predict}}
 #' @method predict mlwinfitIGLS
 #' @export
@@ -869,6 +880,7 @@ predict.mlwinfitIGLS <-  function(object, newdata = NULL, params = NULL, type = 
 #' Returns the log-likelihood from "mlwinfitIGLS" objects.
 #' @param object An \code{\link{mlwinfitIGLS-class}} object.
 #' @param ... Other arguments.
+#' @return The log-likelihood of the fitted model.
 #' @seealso \code{\link[stats4]{logLik-methods}}
 #' @export
 setMethod("logLik", signature(object = "mlwinfitIGLS"), function(object, ...) {
@@ -888,6 +900,7 @@ setMethod("logLik", signature(object = "mlwinfitIGLS"), function(object, ...) {
 #' Returns the deviance from "mlwinfitIGLS" objects.
 #' @param object An \code{\link{mlwinfitIGLS-class}} object
 #' @param ... Other arguments
+#' @return The value of the deviance extracted from the object object.
 #' @seealso \code{\link[stats]{deviance}}
 #' @method deviance mlwinfitIGLS
 #' @export
@@ -904,6 +917,7 @@ deviance.mlwinfitIGLS <- function(object, ...) {
 #' Returns the number of used observations from "mlwinfitIGLS" objects.
 #' @param object An \code{\link{mlwinfitIGLS-class}} object.
 #' @param ... Other arguments.
+#' @return Number of complete observations used in the model fit.
 #' @seealso \code{\link[stats]{nobs}}
 #' @method nobs mlwinfitIGLS
 #' @export
@@ -914,6 +928,7 @@ nobs.mlwinfitIGLS <- function(object, ...) {
 #' Summarize "mlwinfitIGLS" objects
 #' @param object an \code{\link{mlwinfitIGLS-class}} object
 #' @param ... other parameters
+#' @return No return value, called for side effects.
 #' @method summary mlwinfitIGLS
 #' @export
 summary.mlwinfitIGLS <- function(object, ...) {
@@ -926,6 +941,7 @@ summary.mlwinfitIGLS <- function(object, ...) {
 #' @param digits the number of significant digits to use when printing.
 #' @param signif.stars logical. If TRUE, 'significance stars' are printed for each coefficient.
 #' @param ... other parameters
+#' @return No return value, called for side effects.
 #' @seealso \code{\link[base]{print}}
 #' @method print mlwinfitIGLS
 #' @export
@@ -936,6 +952,7 @@ print.mlwinfitIGLS <- function(x, digits = max(3, getOption("digits") - 2), sign
 #' Summarize "mlwinfitIGLS" objects
 #' @param object an \code{\link{mlwinfitIGLS-class}} object
 #' @param ... other parameters
+#' @return No return value, called for side effects.
 #' @seealso \code{\link[methods]{show}}
 #' @method show mlwinfitIGLS
 #' @export
@@ -957,6 +974,7 @@ update.mlwinfitIGLS <- function(object, ...) {
 #' Extract the coefficient vector from "mlwinfitIGLS" objects
 #' @param object An \code{\link{mlwinfitIGLS-class}} object
 #' @param ... Other arguments
+#' @return Coefficients extracted from the model object object.
 #' @seealso \code{\link[stats]{coef}}
 #' @method coef mlwinfitIGLS
 #' @export
@@ -967,6 +985,7 @@ coef.mlwinfitIGLS <- function(object, ...) {
 #' Extract the approximate variance-covariance matrix from "mlwinfitIGLS" objects
 #' @param object An \code{\link{mlwinfitIGLS-class}} object
 #' @param ... Other arguments
+#' @return A matrix of the estimated covariances between the parameter estimates of the model.
 #' @seealso \code{\link[stats]{vcov}}
 #' @method vcov mlwinfitIGLS
 #' @export
@@ -978,6 +997,7 @@ vcov.mlwinfitIGLS <- function(object, ...) {
 #' @param x See \code{\link[stats]{formula}}
 #' @param env See \code{\link[stats]{formula}}
 #' @param ... Other arguments; see \code{\link[stats]{formula}}
+#' @return a model formula.
 #' @method formula mlwinfitIGLS
 #' @export
 formula.mlwinfitIGLS <- function(x, env = parent.frame(), ...) {
@@ -987,6 +1007,7 @@ formula.mlwinfitIGLS <- function(x, env = parent.frame(), ...) {
 #' Returns the log-likelihood from "mlwinfitIGLS" objects.
 #' @param object An \code{\link{mlwinfitIGLS-class}} object.
 #' @param ... Other arguments.
+#' @return The log-likelihood of the fitted model.
 #' @seealso \code{\link[stats]{logLik}}
 #' @method logLik mlwinfitIGLS
 #' @export
@@ -1000,6 +1021,7 @@ logLik.mlwinfitIGLS <- function(object, ...) {
 #' @param include.loglik should the log-likelihood be reported?
 #' @param include.deviance should the deviance be reported?
 #' @param ... Other arguments.
+#' @return The function returns a \link[texreg]{texreg-class} object.
 #' @seealso \code{\link[texreg]{extract}}
 #' @export 
 setMethod("extract", signature = className("mlwinfitIGLS", "R2MLwiN"), function(model, include.nobs = TRUE, include.loglik=TRUE, include.deviance=TRUE, ...) {
@@ -1039,6 +1061,7 @@ setMethod("extract", signature = className("mlwinfitIGLS", "R2MLwiN"), function(
 #' @param obj An \code{\link{mlwinfitIGLS-class}} model.
 #' @param alpha level of the confidence intervals; their coverage should be 1-alpha/2
 #' @param ... Other arguments.
+#' @return model parameter statistics in a form usable by the memisc package.
 #' @seealso \code{\link[memisc]{getSummary}}
 #' @method getSummary mlwinfitIGLS
 #' @export 
@@ -1068,6 +1091,7 @@ getSummary.mlwinfitIGLS <- function (obj, alpha = 0.05, ...) {
 #' @param conf.int should the confidence interval be included?
 #' @param conf.level confidence interval level
 #' @param ... Other arguments.
+#' @return A \code{\link[tibble]{tibble}} with information about model components.
 #' @seealso \code{\link[generics]{tidy}}
 #' @method tidy mlwinfitIGLS
 #' @export 
@@ -1107,6 +1131,7 @@ tidy.mlwinfitIGLS <- function(x, conf.int = FALSE, conf.level = .95, ...) {
 #' @param type.predict Type of prediction to compute
 #' @param type.residuals Type of residuals to compute
 #' @param ... Other arguments.
+#' @return A \code{\link[tibble]{tibble}} with information about data points.
 #' @seealso \code{\link[generics]{augment}}
 #' @method augment mlwinfitIGLS
 #' @export 
@@ -1118,6 +1143,7 @@ augment.mlwinfitIGLS <- function(x, data = x@frame, newdata = NULL, type.predict
 #' Extract GOF measures from a statistical object (broom package).
 #' @param x An \code{\link{mlwinfitIGLS-class}} model.
 #' @param ... Other arguments.
+#' @return a one-row data frame containing goodness of fit statistics for the model.
 #' @seealso \code{\link[generics]{glance}}
 #' @method glance mlwinfitIGLS
 #' @export 

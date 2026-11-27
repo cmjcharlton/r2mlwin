@@ -11,6 +11,9 @@
 
 \item{...}{Other arguments.}
 }
+\value{
+The log-likelihood of the fitted model.
+}
 \description{
 Returns the log-likelihood from "mlwinfitIGLS" objects.
 }

@@ -19,6 +19,9 @@
 
 \item{...}{Other arguments.}
 }
+\value{
+A \code{\link[tibble]{tibble}} with information about data points.
+}
 \description{
 Augment data frame with information derived from the model fit (broom package).
 }

@@ -8,6 +8,7 @@
 #' iterations of the chains.
 #' @param selected A character vector specifying the selected chains to be
 #' plotted.
+#' @return No return value, called for side effects.
 #'
 #' @author Zhang, Z., Charlton, C.M.J., Parker, R.M.A., Leckie, G., and Browne,
 #' W.J. (2016) Centre for Multilevel Modelling, University of Bristol.

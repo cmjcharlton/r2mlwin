@@ -11,6 +11,9 @@
 
 \item{...}{Other arguments.}
 }
+\value{
+Residuals extracted from the object object.
+}
 \description{
 Returns the residual data from "mlwinfitMCMC" objects.
 }

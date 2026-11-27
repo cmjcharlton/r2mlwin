@@ -49,6 +49,9 @@ divided into blocks, each containing some rows. Default,
 
 \item{...}{Other arguments to be pased to \code{\link[lattice]{xyplot}}.}
 }
+\value{
+An invisible "trellis" object.
+}
 \description{
 This function draws predicted lines against an explanatory variable for
 selected groups at a higher (>=2) level. Note that it uses a lot of contiguous memory, and so

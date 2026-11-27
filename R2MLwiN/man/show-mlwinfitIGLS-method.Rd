@@ -9,6 +9,9 @@
 \arguments{
 \item{object}{an \code{\link{mlwinfitIGLS-class}} object}
 }
+\value{
+No return value, called for side effects.
+}
 \description{
 Show objects of class "mlwinfitIGLS"
 }

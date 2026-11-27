@@ -16,6 +16,9 @@ iterations of the chains.}
 \item{selected}{A character vector specifying the selected chains to be
 plotted.}
 }
+\value{
+No return value, called for side effects.
+}
 \description{
 This function draws trajectories of MCMC chains.
 }

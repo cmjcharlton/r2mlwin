@@ -4,8 +4,8 @@
 #' MLwiN macro language. The \code{foreign} package allows R to read data files
 #' for most of these formats.
 #'
-#' MLwiN supports conversion between MLwiN (*.wsz, *.ws), Minitab (*.mtw), SAS
-#' (*.xpt), SPSS (*.sav), and Stata (*.dta) files.
+#' MLwiN supports conversion between MLwiN (*.wsz, *.ws), JMP (*.jmp), 
+#' Minitab (*.mtw), SAS (*.xpt), SPSS (*.sav), and Stata (*.dta) files.
 #'
 #' @param wsfile A file name specifying the data file (with a specific
 #' extension) to be converted.
@@ -17,6 +17,7 @@
 #' @param x64 A logical value indicating whether the 64 bit version of MLwiN is
 #' used, the default for this is determined by the version of R used. If
 #' \code{FALSE}, the 32 bit version is called.
+#' @return No return value, called for side effects.
 #'
 #' @details
 #' The converted data file (with a specific extension) will be saved to the file

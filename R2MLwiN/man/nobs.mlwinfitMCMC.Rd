@@ -11,6 +11,9 @@
 
 \item{...}{Other arguments.}
 }
+\value{
+Number of complete observations used in the model fit.
+}
 \description{
 Returns the number of used observations from "mlwinfitMCMC" objects.
 }

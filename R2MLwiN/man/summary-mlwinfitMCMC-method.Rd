@@ -11,6 +11,9 @@
 
 \item{...}{other parameters}
 }
+\value{
+an S4 object of class "mlwinfitMCMC" containing the model fit information.
+}
 \description{
 Summarize "mlwinfitMCMC" objects
 }

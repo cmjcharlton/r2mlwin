@@ -14,6 +14,7 @@
 #' auto-correlation function. \code{pacf.maxlag = 10} by default. See \code{\link[stats:acf]{pacf}}.
 #' @param ...  Other graphical parameters (see \code{\link[graphics]{par}} for
 #' details).
+#' @return No return value, called for side effects.
 #'
 #' @details A variety of plots and statistics are displayed in an R graphic
 #' window, including the following:

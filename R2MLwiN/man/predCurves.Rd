@@ -40,6 +40,9 @@ divided into blocks, each containing some rows. Default,
 
 \item{...}{Other arguments to be passed to \code{\link[lattice]{xyplot}}.}
 }
+\value{
+An invisible "trellis" object.
+}
 \description{
 This function draws predicted curves (lines) against an explanatory variable
 for each category of a categorical variable.

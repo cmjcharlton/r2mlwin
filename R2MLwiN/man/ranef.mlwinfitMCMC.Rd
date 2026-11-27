@@ -13,6 +13,9 @@
 
 \item{...}{Other arguments}
 }
+\value{
+an object of class 'ranef.mer' (see\code{\link[lme4]{ranef}} for details).
+}
 \description{
 Extract the conditional means of the random effects from "mlwinfitMCMC" objects
 }

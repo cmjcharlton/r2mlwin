@@ -11,6 +11,9 @@
 
 \item{...}{Other arguments}
 }
+\value{
+Coefficients extracted from the model object object.
+}
 \description{
 Extract the coefficient vector from "mlwinfitMCMC" objects
 }

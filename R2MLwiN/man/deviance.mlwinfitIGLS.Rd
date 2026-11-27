@@ -11,6 +11,9 @@
 
 \item{...}{Other arguments}
 }
+\value{
+The value of the deviance extracted from the object object.
+}
 \description{
 Returns the deviance from "mlwinfitIGLS" objects.
 }

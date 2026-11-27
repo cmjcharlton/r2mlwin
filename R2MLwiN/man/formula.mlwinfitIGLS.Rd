@@ -13,6 +13,9 @@
 
 \item{...}{Other arguments; see \code{\link[stats]{formula}}}
 }
+\value{
+a model formula.
+}
 \description{
 "mlwinfitIGLS" model formula
 }

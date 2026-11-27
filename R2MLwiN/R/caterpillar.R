@@ -18,6 +18,7 @@
 #' should be used; see \code{\link[graphics]{plot.default}}.
 #' @param ylim The y limits of the plot; see \code{\link[graphics]{plot.default}}.
 #' @param main A main title for the plot; see \code{\link[graphics]{plot.default}}.
+#' @return No return value, called for side effects.
 #'
 #' @author Zhang, Z., Charlton, C.M.J., Parker, R.M.A., Leckie, G., and Browne,
 #' W.J. (2016) Centre for Multilevel Modelling, University of Bristol, U.K.

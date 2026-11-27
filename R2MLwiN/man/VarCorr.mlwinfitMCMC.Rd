@@ -13,6 +13,9 @@
 
 \item{...}{Other arguments}
 }
+\value{
+a matrix with the estimated variances, standard deviations, and correlations for the random effects.
+}
 \description{
 Calculates the estimated variances, standard deviations, and correlations between the random-effects term from "mlwinfitMCMC" objects
 }

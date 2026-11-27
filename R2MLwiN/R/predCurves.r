@@ -19,6 +19,7 @@
 #' divided into blocks, each containing some rows. Default,
 #' \code{legend.ncol = 2}.
 #' @param ...  Other arguments to be passed to \code{\link[lattice]{xyplot}}.
+#' @return An invisible "trellis" object.
 #'
 #' @author Zhang, Z., Charlton, C.M.J., Parker, R.M.A., Leckie, G., and Browne,
 #' W.J. (2016) Centre for Multilevel Modelling, University of Bristol.

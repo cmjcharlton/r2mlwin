@@ -11,6 +11,9 @@
 
 \item{...}{Other arguments.}
 }
+\value{
+a one-row data frame containing goodness of fit statistics for the model.
+}
 \description{
 Extract GOF measures from a statistical object (broom package).
 }

@@ -15,6 +15,9 @@
 
 \item{...}{Other arguments.}
 }
+\value{
+A \code{\link[tibble]{tibble}} with information about model components.
+}
 \description{
 Summarises information about the components of a model from a statistical object (broom package).
 }

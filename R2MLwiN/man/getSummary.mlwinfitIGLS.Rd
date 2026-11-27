@@ -13,6 +13,9 @@
 
 \item{...}{Other arguments.}
 }
+\value{
+model parameter statistics in a form usable by the memisc package.
+}
 \description{
 Extract coefficients and GOF measures from a statistical object (memisc package).
 }

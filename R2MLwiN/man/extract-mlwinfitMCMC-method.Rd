@@ -29,6 +29,9 @@
 
 \item{...}{Other arguments.}
 }
+\value{
+The function returns a \link[texreg]{texreg-class} object.
+}
 \description{
 Extract coefficients and GOF measures from a statistical object.
 }
